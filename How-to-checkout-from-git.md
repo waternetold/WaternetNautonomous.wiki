@@ -22,7 +22,7 @@ Initialiseer git in je werkmap
 
 Voer het git clone commando uit
 
-`git clone git@github.com:waternet/WaternetNautonomous.git
+`git clone git@github.com:waternet/WaternetNautonomous.git`
 
 Ga naar de map en initieer en update de submodules
 
