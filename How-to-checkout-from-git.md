@@ -1,10 +1,10 @@
-## (Optioneel) Generate SSH key
+## (Optional) Generate SSH key
 
 Generate a key
 
 `ssh-keygen -t rsa -b 4096 -C"my_email@address.com"`
 
-Show public part
+Show public part of the key
 
 `cat ~/.ssh/id_rsa.pub`
 
