@@ -1,30 +1,30 @@
-## (Optioneel) Maak een SSH key
+## (Optioneel) Generate SSH key
 
-Genereer een key
+Generate a key
 
 `ssh-keygen -t rsa -b 4096 -C"my_email@address.com"`
 
-Toon het publieke deel
+Show public part
 
 `cat ~/.ssh/id_rsa.pub`
 
-Op de github website ga naar 
+Visit the following menu at github 
 
 `Settings | SSH Keys | Add new key `
 
-Kopieer de inhoud uit het cat commando onder de SSH sleutel
+Copy the result of the cat command under SSH key
 
-## Klonen van de repository
+## Clone repository
 
-Initialiseer git in je werkmap
+Initialise git in working map
 
 `git init`
 
-Voer het git clone commando uit
+Clone repository
 
 `git clone git@github.com:waternet/WaternetNautonomous.git`
 
-Ga naar de map en initieer en update de submodules
+Change to path and initiate and update the submodules
 
 `cd WaternetNautonomous`
 
