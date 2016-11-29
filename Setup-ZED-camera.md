@@ -18,6 +18,7 @@ Check if the ZED is working by running ZED Explorer (found in /usr/local/zed/too
 
 ## Connecting to ROS
 
+Follow the instruction at http://wiki.ros.org/zed-ros-wrapper
 
 
 
