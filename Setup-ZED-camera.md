@@ -2,9 +2,11 @@
 
 We assume that nothing has been installed (except for the NVidia driver from the additional drivers option in Ubuntu) so we need to install Cuda, OpenCV, ZED SDK and the ROS package.
 
+Note; it is best to use the NVidia 367.57 driver that comes with the current 16.04 release, other drivers seem to introduce a lot of conflicts!
+
 ## Installation of opencv 3.1
 
-Install OpenCV using the install-opencv.sh script in the nautonomous/scripts-ubuntu-debian repo (forked from milq/scripts-ubuntu-debian). Run with sudo, wait and keep fingers crossed.
+Install OpenCV using the install-opencv.sh script in the nautonomous/scripts-ubuntu-debian repo (forked from milq/scripts-ubuntu-debian). Run with sudo, wait and keep fingers crossed (works flawlessly with NVidia 367.57 driver).
 
 ## Installation of Cuda
 
