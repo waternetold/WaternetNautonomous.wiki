@@ -20,6 +20,22 @@ Check if the ZED is working by running ZED Explorer (found in /usr/local/zed/too
 
 ## Connecting to ROS
 
+### Compiling the wrapper ###
+* clone https://github.com/stereolabs/zed-ros-wrapper in the src path
+* be sure to have called the setup.bash script 
+* catkin_make --source src/zed-ros-wrapper
+
+### Testing ###
+* roslaunch zed_wrapper zed.launch
+
+### Possible issues and solutions ###
+Note; if you get the issue with the libnvidia-fatbinaryloader.so.367 add the NVidia libs to the library path
+
+Add to library path, create a file (nvidia.conf) containing the path to the libraries (/usr/lib/nvidia-367)
+* sudo nano /etc/ld.so.conf.d/nvidia.conf
+* /usr/lib/nvidia-367
+* sudo ldconfig
+
 Follow the instruction at http://wiki.ros.org/zed-ros-wrapper
 
 
