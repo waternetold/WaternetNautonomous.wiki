@@ -23,18 +23,15 @@ Check if the ZED is working by running ZED Explorer (found in /usr/local/zed/too
 ### Compiling the wrapper ###
 * clone https://github.com/stereolabs/zed-ros-wrapper in the src path
 * be sure to have called the setup.bash script 
-* catkin_make --source src/zed-ros-wrapper
+* catkin_make
 
 ### Testing ###
 * roslaunch zed_wrapper zed.launch
 
-### Possible issues and solutions ###
-Note; if you get the issue with the libnvidia-fatbinaryloader.so.367 add the NVidia libs to the library path
+### Warning ###
+Be sure to disable SecureBoot or it will give a major headache. You will know that you are on the wrong track if you find an error like missing the libnvidia-fatbinaryloader.so.367 Took me 3 days to find that out..
 
-**Do not use ldconfig, this will break your xserver**
 
-Add the following line to your .bashrc
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/nvidia-367
  
 Follow the instruction at http://wiki.ros.org/zed-ros-wrapper (but use **catkin_make** instead of catkin_make zed-ros-wrapper)
 
