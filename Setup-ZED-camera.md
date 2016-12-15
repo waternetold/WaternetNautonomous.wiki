@@ -31,15 +31,11 @@ Check if the ZED is working by running ZED Explorer (found in /usr/local/zed/too
 ### Possible issues and solutions ###
 Note; if you get the issue with the libnvidia-fatbinaryloader.so.367 add the NVidia libs to the library path
 
-Add to library path, create a file (nvidia.conf) containing the path to the libraries (/usr/lib/nvidia-367)
-* sudo nano /etc/ld.so.conf.d/nvidia.conf
-* /usr/lib/nvidia-367
-* sudo ldconfig
+**Do not use ldconfig, this will break your xserver**
 
-Note; this can break your x-server, if that happens, start a session without the x-server, remove the nvidia.conf file and run ldconfig again.
-
-Workaround; ...
-
+Add the following line to your .bashrc
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/nvidia-367
+ 
 Follow the instruction at http://wiki.ros.org/zed-ros-wrapper
 
 
