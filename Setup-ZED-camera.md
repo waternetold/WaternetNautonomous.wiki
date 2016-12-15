@@ -36,6 +36,10 @@ Add to library path, create a file (nvidia.conf) containing the path to the libr
 * /usr/lib/nvidia-367
 * sudo ldconfig
 
+Note; this can break your x-server, if that happens, start a session without the x-server, remove the nvidia.conf file and run ldconfig again.
+
+Workaround; ...
+
 Follow the instruction at http://wiki.ros.org/zed-ros-wrapper
 
 
