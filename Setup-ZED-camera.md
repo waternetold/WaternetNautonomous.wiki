@@ -32,10 +32,6 @@ Check if the ZED is working by running ZED Explorer (found in /usr/local/zed/too
 Be sure to disable SecureBoot or it will give a major headache. You will know that you are on the wrong track if you find an error like missing the libnvidia-fatbinaryloader.so.367 Took me 3 days to find that out..
 
 
- 
-Follow the instruction at http://wiki.ros.org/zed-ros-wrapper (but use **catkin_make** instead of catkin_make zed-ros-wrapper)
-
-
 
 
 
