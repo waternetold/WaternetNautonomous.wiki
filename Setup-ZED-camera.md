@@ -36,7 +36,7 @@ Note; if you get the issue with the libnvidia-fatbinaryloader.so.367 add the NVi
 Add the following line to your .bashrc
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/nvidia-367
  
-Follow the instruction at http://wiki.ros.org/zed-ros-wrapper
+Follow the instruction at http://wiki.ros.org/zed-ros-wrapper (but use **catkin_make** instead of catkin_make zed-ros-wrapper)
 
 
 
