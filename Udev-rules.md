@@ -12,5 +12,8 @@ Edit with editor (e.g. gedit/nano) and add:
 
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="nautonomous/imu"`
 
+Add permissions to new symlinks:
+`sudo chmod 777 /dev/nautonomous/gps /dev/nautonomous/actuation /dev/nautonomous/imu`
+
 To reload udev rules:
 `sudo udevadm control --reload-rules`
