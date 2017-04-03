@@ -11,3 +11,6 @@ Edit with editor (e.g. gedit/nano) and add:
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="bef3", SYMLINK+="nautonomous/actuation"`
 
 `SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="nautonomous/imu"`
+
+To reload udev rules:
+`sudo udevadm control --reload-rules`
