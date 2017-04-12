@@ -16,6 +16,7 @@ package-name:
 * razor-imu-9dof
 * robot-pose-ekf
 * map-server
+* move-base
 
 
 
