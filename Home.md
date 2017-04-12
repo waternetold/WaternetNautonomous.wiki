@@ -11,6 +11,7 @@ Most problems with missing header files or libraries can be resolved using the a
 
 package-name:
 * rosbridge-library
+* rosapi
 * gps-common
 * razor-imu-9dof
 * robot-pose-ekf
