@@ -10,6 +10,8 @@ Most problems with missing header files or libraries can be resolved using the a
 <pre>sudo apt install ros-kinetic-package-name</pre>
 
 package-name:
+* rosbridge-library
+* gps-common
 * razor-imu-9dof
 * robot-pose-ekf
 * map-server
