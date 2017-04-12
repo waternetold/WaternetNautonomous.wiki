@@ -17,7 +17,7 @@
 
 ## Installing ROS
 Installing ROS can be done in two ways:
-* Follow the tutorial on the ROS website [here](http://wiki.ros.org/kinetic/Installation/Ubuntu), use the ros-kinetic-desktop-full version
+* Follow the tutorial on the ROS website [here](http://wiki.ros.org/kinetic/Installation/Ubuntu), use the `ros-kinetic-desktop-full` version
 * Follow the tutorial from [JetsonHacks](http://www.jetsonhacks.com/2017/03/27/robot-operating-system-ros-nvidia-jetson-tx2/)
 
 The latter has not yet been tested.
