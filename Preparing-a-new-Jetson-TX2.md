@@ -1,5 +1,3 @@
-# Preparing a new Jetson TX2
-
 ## Installing the newest JetPack software and flash the newest software to the Jetson
 ### The installation requires:
 * A host computer with Ubuntu 14.04 or 16.04 installed
