@@ -31,7 +31,9 @@ Move the MobileClient.ovpn file from a computer to your mobile phone's SD-card. 
 
 ## Connecting a nautonomous to the VPN server
 Every nautonomous should have a static IP-address in the VPN subnet, to make accessing them as easy as possible.
-Therefore, a nautonomous .ovpn file can be be used by 1 user at a time. A new nautonomous.ovpn file should be generated for each new nautonomous boat. This is done on the webserver. As long as the webserver is a Raspberry Pi, this is done as follows (might be applicable for the more definite webserver as well):
+Therefore, a nautonomous .ovpn file can be be used by 1 user at a time. If a laptop is used to act like a Jetson, and this Jetson already had a .ovpn file configured, use the same .ovpn file for the laptop and skip to the 'connect on linux' section [above](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN#using-ovpn-file-to-connect-on-linux). 
+
+If a new nautonomous boat is added to the fleet, a new nautonomous.ovpn file should be generated. This is done on the webserver. As long as the webserver is a Raspberry Pi, this is done as follows (might be applicable for the more definite webserver as well):
 * Steps
 * Will
 * Follow
