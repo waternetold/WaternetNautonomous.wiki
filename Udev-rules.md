@@ -9,6 +9,7 @@ New symlinks should have a format like: `/dev/nautonomous/<sensor-name>`.
     * `SUBSYSTEM=="tty", ATTRS{idVendor}=="1546", ATTRS{idProduct}=="01a8", SYMLINK+="nautonomous/gps"`
     * `SUBSYSTEM=="tty", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="bef3", SYMLINK+="nautonomous/actuation"`
     * `SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="nautonomous/imu"`
+* Each of these rules should be on a single line.
 * Add any new rules for new sensors in this same way, finding the unique idVendor and idProduct.
 * Add permissions to new symlinks: `sudo chmod 777 /dev/nautonomous/gps /dev/nautonomous/actuation /dev/nautonomous/imu`
 * Now reload the udeve rules in order for them to apply using this command: `sudo udevadm control --reload-rules`. You might have to reconnect the sensors afterwards.
