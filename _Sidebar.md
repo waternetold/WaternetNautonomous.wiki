@@ -1,7 +1,7 @@
 #### Preparing a Jetson for first-time use
-**[Installing/flashing OS software](https://github.com/waternet/WaternetNautonomous/wiki/Preparing-a-new-Jetson-TX2)**   
-**[Checkout software from GIT](https://github.com/waternet/WaternetNautonomous/wiki/How-to-checkout-from-git)**   
-**[Setup udev rules for sensors](https://github.com/waternet/WaternetNautonomous/wiki/Udev-rules)**   
+**[Installing/flashing OS software](https://github.com/waternet/WaternetNautonomous/wiki/Preparing-a-new-Jetson-TX2)**    
+**[Setup udev rules for sensors](https://github.com/waternet/WaternetNautonomous/wiki/Udev-rules)**    
+**[Checkout software from GIT](https://github.com/waternet/WaternetNautonomous/wiki/How-to-checkout-from-git)**  
 **[Building the software](https://github.com/waternet/WaternetNautonomous/wiki/Building-the-software)**   
 
 #### GIT
