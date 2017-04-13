@@ -5,7 +5,7 @@
 **[Building the software](https://github.com/waternet/WaternetNautonomous/wiki/Building-the-software)**   
 
 #### VPN
-**[Setting up a connection](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN)**
+**[Setting up a VPN connection](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN)**
 
 #### GIT
 **[GIT Submodules HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)**   
