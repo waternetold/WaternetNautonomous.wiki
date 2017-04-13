@@ -29,5 +29,5 @@ Then follow the rest of the tutorial (execute command `./makeKernel.sh` etc).
 When finished, do a reboot.
 
 
-Now you are ready to clone the Nautonomous software. For instructions, first see [this](https://github.com/waternet/WaternetNautonomous/wiki/How-to-checkout-from-git) page, and then follow the instructions [here](https://github.com/waternet/WaternetNautonomous/wiki).
+Now you are ready to clone the Nautonomous software. For instructions, see the next steps in the sidebar to the right
 
