@@ -7,7 +7,7 @@ Most problems with missing header files or libraries can be resolved using the a
  
 `sudo apt install ros-kinetic-<package-name>`
 
-<package-name> can be:
+`<package-name>` can be:
 * rosbridge-suite
 * rosapi
 * gps-common
