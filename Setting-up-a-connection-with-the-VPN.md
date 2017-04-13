@@ -9,7 +9,7 @@ Download the OpenVPN installer from [this](https://openvpn.net/index.php/open-so
 Download tunnelblick [here](https://tunnelblick.net/). Since nobody has mac OSx in this project at the moment, there is no experience with this software.
 
 ### Mobile phone (android, iphone, windows phone)
-Download the free "OpenVPN Connect" app from the app store
+Download the free "OpenVPN Connect" app from the respective app store.
 
 
 
