@@ -1,7 +1,7 @@
-#### [Preparing a new Jetson TX2](https://github.com/waternet/WaternetNautonomous/wiki/Preparing-a-new-Jetson-TX2)   
+**[Preparing a new Jetson TX2](https://github.com/waternet/WaternetNautonomous/wiki/Preparing-a-new-Jetson-TX2)**   
 * [Checkout software from GIT](https://github.com/waternet/WaternetNautonomous/wiki/How-to-checkout-from-git)   
 * [Setup udev rules for sensors](https://github.com/waternet/WaternetNautonomous/wiki/Udev-rules)   
 * [Building the first time](https://github.com/waternet/WaternetNautonomous/wiki)
 
-##### [GIT HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)   
-##### [Setup ZED Camera](https://github.com/waternet/WaternetNautonomous/wiki/Setup-ZED-camera)   
+**[GIT HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)**   
+**[Setup ZED Camera](https://github.com/waternet/WaternetNautonomous/wiki/Setup-ZED-camera)**   
