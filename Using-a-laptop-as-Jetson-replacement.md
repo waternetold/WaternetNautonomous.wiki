@@ -6,6 +6,6 @@ The software running on the Jetson is easily portable to be used on a laptop. Th
 * Checkout the software from git as described [here](https://github.com/waternet/WaternetNautonomous/wiki/How-to-checkout-from-git)
 * Build the software as described [here](https://github.com/waternet/WaternetNautonomous/wiki/Building-the-software)
 * Connect the sensors/actuators to the laptop the same way they would be connected to the Jetson (i.e. IMU in USB3 etc)
-* Connect to the VPN with the same .ovpn file the replaced Jetson used, as described in [these]() instructions. Make sure the Jetson it replaces is powered off, to prevent conflicts.
+* Connect to the VPN with the same .ovpn file the replaced Jetson used, as described in [these](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN) instructions. Make sure the Jetson it replaces is powered off, to prevent conflicts.
 * Make sure the laptop isn't in energy-saving mode when used on a battery, and change the setting where it will go in sleep mode when the lid is closed.
 * Launch the software!
