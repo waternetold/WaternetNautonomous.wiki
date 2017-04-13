@@ -3,6 +3,5 @@
 * [Setup udev rules for sensors](https://github.com/waternet/WaternetNautonomous/wiki/Udev-rules)   
 * [Building the first time](https://github.com/waternet/WaternetNautonomous/wiki)
 
-[GIT HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)
-
+[GIT HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)   
 [Setup ZED Camera](https://github.com/waternet/WaternetNautonomous/wiki/Setup-ZED-camera)   
