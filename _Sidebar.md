@@ -8,7 +8,7 @@
 **[GIT Submodules HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)**   
 
 #### Laptop instead of Jetson
-**[Using a laptop as replacement for Jetson](https://github.com/waternet/WaternetNautonomous/wiki/Using-a-laptop-as-Jetson-replacement)    
+**[Using a laptop as replacement for Jetson](https://github.com/waternet/WaternetNautonomous/wiki/Using-a-laptop-as-Jetson-replacement)**    
 
 #### ZED Camera
 **[Setup ZED Camera](https://github.com/waternet/WaternetNautonomous/wiki/Setup-ZED-camera)**   
