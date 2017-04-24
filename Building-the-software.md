@@ -3,18 +3,4 @@
 * Be sure to have called devel/setup.bash 
 * Run catkin build
 
-### Missing header files or libraries ###
-Most problems with missing header files or libraries can be resolved using the apt command
- 
-`sudo apt install ros-kinetic-<package-name>`
-
-`<package-name>` can be:
-* rosbridge-suite
-* rosapi
-* gps-common
-* razor-imu-9dof
-* robot-pose-ekf
-* map-server
-* move-base
-
 
