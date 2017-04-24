@@ -20,6 +20,11 @@ Installing ROS can be done in two ways:
 
 The latter has not yet been tested.
 
+### Missing header files or libraries ###
+Most problems with missing header files or libraries can be resolved using the apt command
+ 
+`sudo apt install ros-kinetic-rosbridge-suite ros-kinetic-rosapi ros-kinetic-gps-common ros-kinetic-razor-imu-9dof ros-kinetic-robot-pose-ekf ros-kinetic-map-server ros-kinetic-move-base`
+
 ## Enabling the CDC_ACM module in the kernel
 The new Jetson TX2 doesn't have the USB_CONFIG_ACM module enabled by default, which makes it impossible to use the GPS and the actuation platform. To enable this, follow the JetsonHacks tutorial [here](http://www.jetsonhacks.com/2017/03/25/build-kernel-and-modules-nvidia-jetson-tx2/) but after saving & closing the .config script (after `./getKernelSources.sh`) execute the following command:
 
