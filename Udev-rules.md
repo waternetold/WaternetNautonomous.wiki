@@ -7,7 +7,7 @@ New symlinks should have a format like: `/dev/nautonomous/<sensor-name>`.
 * Create/edit the file `99-nautonomous.rules` with your preferred editor (gedit/nano/vim etc)
 * For the currently used sensors, make sure the following rules are present:
     * `SUBSYSTEM=="tty", ATTRS{idVendor}=="1546", ATTRS{idProduct}=="01a8", SYMLINK+="nautonomous/gps"`
-    * `SUBSYSTEM=="tty", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="bef3", SYMLINK+="nautonomous/actuation"`
+    * `SUBSYSTEM=="tty", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="bef3", ENV{ID_USB_INTERFACE_NUM}=="00", SYMLINK+="nautonomous/actuation"`
     * `SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="nautonomous/imu"`
 * Each of these rules should be on a single line.
 * Add any new rules for new sensors in this same way, finding the unique idVendor and idProduct.
