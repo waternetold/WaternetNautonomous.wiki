@@ -46,3 +46,39 @@ gyro x,y,z (current/average) = 12.00/9.14  -13.00/-13.27  -2.00/-1.64
 **avg: x,y,z  = 9.21    -13.27    -1.62**
 
 Important: Clone the software for the razor for arduino here (https://github.com/KristofRobot/razor_imu_9dof) instead of the github above, fill in the calibration values and upload the code, this repo has a different output method that is only allowed by the ROS module.
+
+So the sensor calibration part looks like:
+`// SENSOR CALIBRATION`
+`/*****************************************************************/`
+`// How to calibrate? Read the tutorial at http://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs`
+`// Put MIN/MAX and OFFSET readings for your board here!`
+`// Accelerometer`
+`// "accel x,y,z (min/max) = X_MIN/X_MAX  Y_MIN/Y_MAX  Z_MIN/Z_MAX"`
+`float ACCEL_X_MIN = -267;`
+`float ACCEL_X_MAX = 275;`
+`float ACCEL_Y_MIN = -260;`
+`float ACCEL_Y_MAX = 269;`
+`float ACCEL_Z_MIN = -297;`
+`float ACCEL_Z_MAX = 252;`
+
+`// Magnetometer (standard calibration mode)`
+`// "magn x,y,z (min/max) = X_MIN/X_MAX  Y_MIN/Y_MAX  Z_MIN/Z_MAX"`
+`float MAGN_X_MIN = -600;`
+`float MAGN_X_MAX = 600;`
+`float MAGN_Y_MIN = -600;`
+`float MAGN_Y_MAX = 600;`
+`float MAGN_Z_MIN = -600;`
+`float MAGN_Z_MAX = 600;`
+
+`// Magnetometer (extended calibration mode)`
+`// Set to true to use extended magnetometer calibration (compensates hard & soft iron errors)`
+`boolean CALIBRATION__MAGN_USE_EXTENDED = true;`
+`float magn_ellipsoid_center[3] = {-283.813, 141.321, 688.046}; `
+`float magn_ellipsoid_transform[3][3] = {{0.833180, 0.0225213, -0.0279958}, {0.0225213, 0.863878, 0.0235058}, {-0.0279958, 0.0235058, 0.992378}};`
+
+`// Gyroscope`
+`// "gyro x,y,z (current/average) = .../OFFSET_X  .../OFFSET_Y  .../OFFSET_Z`
+`float GYRO_AVERAGE_OFFSET_X = 9.21;`
+`float GYRO_AVERAGE_OFFSET_Y = -13.27;`
+`float GYRO_AVERAGE_OFFSET_Z = -1.62;`
+
