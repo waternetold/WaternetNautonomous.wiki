@@ -9,10 +9,15 @@ In Arduino/Razor_AHRS/Razor_AHRS.ino uncomment the following line, this is the h
 **Accelerator**
 My Accelerator calibration results were (these are 5 independent measurements):
 accel x,y,z (min/max) = -266.00/274.00  -258.00/266.00  -298.00/265.00 
+
 accel x,y,z (min/max) = -265.00/279.00  -270.00/270.00  -295.00/248.00
+
 accel x,y,z (min/max) = -267.00/270.00  -259.00/277.00  -294.00/237.00
+
 accel x,y,z (min/max) = -264.00/280.00  -258.00/266.00  -296.00/258.00
+
 accel x,y,z (min/max) = -282.00/271.00  -256.00/268.00  -303.00/253.00
+
 
 **avg: x,y,z (min/max) = -267.00/275.00  -260.00/269.00  -297.00/252.00 **
 
@@ -28,10 +33,15 @@ After about 2 minutes the screen says, max samples reached. And the result was:
 **Gyroscope**
 My results were as follows (these are 5 independent measurements):
 gyro x,y,z (current/average) = 7.00/9.45  -13.00/-13.15  -2.00/-1.67  
+
 gyro x,y,z (current/average) = 8.00/9.20  -14.00/-13.29  -2.00/-1.57  
+
 gyro x,y,z (current/average) = 9.00/9.11  -13.00/-13.28  -2.00/-1.53  
+
 gyro x,y,z (current/average) = 8.00/9.17  -12.00/-13.34  -1.00/-1.69  
+
 gyro x,y,z (current/average) = 12.00/9.14  -13.00/-13.27  -2.00/-1.64 
+
 
 **avg: x,y,z  = 9.21    -13.27    1.62**
 
