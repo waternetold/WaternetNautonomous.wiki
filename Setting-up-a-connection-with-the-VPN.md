@@ -34,10 +34,10 @@ Every nautonomous should have a static IP-address in the VPN subnet, to make acc
 Therefore, a nautonomous .ovpn file can be be used by 1 user at a time. If a laptop is used to act like a Jetson, and this Jetson already had a .ovpn file configured, use the same .ovpn file for the laptop and skip to the 'connect on linux' section [above](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN#using-ovpn-file-to-connect-on-linux). 
 
 If a new nautonomous boat is added to the fleet, a new nautonomous.ovpn file should be generated. This is done on the webserver. As long as the webserver is a Raspberry Pi, this is done as follows (might be applicable for the more definite webserver as well):
-* Steps
-* Will
-* Follow
-* Open the generated file, located in `/home/nautonomous/openvpn` and add the line `askpass /var/ssl/auth.txt` under the line `auth SHA256`.
+* run the command `pivpn add`
+* Provide the name for the client file
+* Provide a password for the client file, and confirm the password. If the passwords match, a file will be generated.
+* Open the generated file, located in `/home/nautonomous/ovpns` and add the line `askpass /var/ssl/auth.txt` under the line `auth SHA256`.
 * Copy the .ovpn file into the cloned openvpn_client_files repository, next `git add`, `git commit` and `git push` it. Also add the filename + password to the private repository's readme.
 
 Now, the new file can be `git pull`'d or `git clone`'d (depending on whether you allready cloned the files before) on the Jetson corresponding to the new Nautonomous boat. The rest of the steps are equal to the 'connect on Linux' section [above](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN#using-ovpn-file-to-connect-on-linux) (including the steps to create a file containing the password you just set up while generating the new .ovpn file on the webserver). 
