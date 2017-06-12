@@ -8,7 +8,7 @@ In Arduino/Razor_AHRS/Razor_AHRS.ino uncomment the following line, this is the h
 
 **Accelerator**
 My Accelerator calibration results were (these are 5 independent measurements):
-accel x,y,z (min/max) = -266.00/274.00  -258.00/266.00  -298.00/265.00
+accel x,y,z (min/max) = -266.00/274.00  -258.00/266.00  -298.00/265.00 
 accel x,y,z (min/max) = -265.00/279.00  -270.00/270.00  -295.00/248.00
 accel x,y,z (min/max) = -267.00/270.00  -259.00/277.00  -294.00/237.00
 accel x,y,z (min/max) = -264.00/280.00  -258.00/266.00  -296.00/258.00
