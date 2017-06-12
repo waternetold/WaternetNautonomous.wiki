@@ -4,14 +4,18 @@ Follow this guide from "Setting up the software"
 https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/tutorial 
 
 In Arduino/Razor_AHRS/Razor_AHRS.ino uncomment the following line, this is the hardware version that we are using:
-#define HW__VERSION_CODE 10736
+`#define HW__VERSION_CODE 10736`
 
 **Accelerator**
 My Accelerator calibration results were (these are 5 independent measurements):
 accel x,y,z (min/max) = -266.00/274.00  -258.00/266.00  -298.00/265.00 
+
 accel x,y,z (min/max) = -265.00/279.00  -270.00/270.00  -295.00/248.00 
+
 accel x,y,z (min/max) = -267.00/270.00  -259.00/277.00  -294.00/237.00 
+
 accel x,y,z (min/max) = -264.00/280.00  -258.00/266.00  -296.00/258.00 
+
 accel x,y,z (min/max) = -282.00/271.00  -256.00/268.00  -303.00/253.00 
 
 **avg: x,y,z (min/max) = -267.00/275.00  -260.00/269.00  -297.00/252.00 **
