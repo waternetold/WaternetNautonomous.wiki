@@ -45,3 +45,4 @@ gyro x,y,z (current/average) = 12.00/9.14  -13.00/-13.27  -2.00/-1.64
 
 **avg: x,y,z  = 9.21    -13.27    -1.62**
 
+Important: Clone the software for the razor for arduino here (https://github.com/KristofRobot/razor_imu_9dof) instead of the github above, fill in the calibration values and upload the code, this repo has a different output method that is only allowed by the ROS module.
