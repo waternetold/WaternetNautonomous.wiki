@@ -6,6 +6,7 @@
 
 #### VPN
 **[Setting up a VPN connection](https://github.com/waternet/WaternetNautonomous/wiki/Setting-up-a-connection-with-the-VPN)**
+**[Adding a new user to the VPN network](https://github.com/waternet/WaternetNautonomous/wiki/Adding-a-new-user-to-the-VPN-network)**
 
 #### GIT
 **[GIT Submodules HowTo](https://github.com/waternet/WaternetNautonomous/wiki/GIT-Submodules-hotwo)**   
