@@ -20,6 +20,18 @@ Installing ROS can be done in two ways:
 
 The latter has not yet been tested.
 
+### Possible error during ROS installation - sudo rosdep init
+
+If you get the following error; 
+
+`ERROR: cannot download default sources list from:
+https://raw.githubusercontent.com/ros/rosdistro/master/rosdep/sources.list.d/20-default.list
+Website may be down.`
+
+use the command;
+
+`sudo c_rehash /etc/ssl/certs`
+
 ### Missing header files or libraries ###
 Most problems with missing header files or libraries can be resolved using the apt command
  
