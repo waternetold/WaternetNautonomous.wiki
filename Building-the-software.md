@@ -5,7 +5,7 @@
 
 ### Version 2
 
-Be sure build nautonomous_state_msgs and nautonomous_msgs first
+Be sure to build nautonomous_state_msgs and nautonomous_msgs first
 * catkin build nautonomous_state_msgs
 * catkin build nautonomous_msgs
 
