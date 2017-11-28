@@ -1,3 +1,5 @@
+## this part is obsolete .. todo > update or remove
+
 ## (Optional) Generate SSH key
 
 Generate a key
