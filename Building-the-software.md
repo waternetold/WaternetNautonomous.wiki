@@ -3,4 +3,10 @@
 * Be sure to have called devel/setup.bash 
 * Run catkin build
 
+### Version 2
+
+Be sure build nautonomous_state_msgs and nautonomous_msgs first
+* catkin build nautonomous_state_msgs
+* catkin build nautonomous_msgs
+
 
