@@ -9,4 +9,7 @@ Be sure to build nautonomous_state_msgs and nautonomous_msgs first
 * catkin build nautonomous_state_msgs
 * catkin build nautonomous_msgs
 
+Install the utm python library
+* sudo easy_install pip
+* sudo pip install utm
 
