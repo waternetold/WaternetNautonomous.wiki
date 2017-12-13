@@ -16,3 +16,6 @@
 
 #### ZED Camera
 **[Setup ZED Camera](https://github.com/waternet/WaternetNautonomous/wiki/Setup-ZED-camera)**   
+
+### Actuation platform
+**[Flashing the actuation platform](https://github.com/waternet/WaternetNautonomous/wiki/Actuation-platform)**   
