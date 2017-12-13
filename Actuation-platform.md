@@ -1,0 +1,3 @@
+The actuation platform is a micro controller that switches between the control input from the Jetson and from the remote controller. The micro controller runs a custom made code that can be found in this repository. 
+
+The micro controller is a TI Hercules TMS570LC43x LaunchPad Development kit (LAUNCHXL2-570LC43). Flashing this micro controller requires .... 
