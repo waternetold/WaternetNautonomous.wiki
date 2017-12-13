@@ -3,13 +3,12 @@
 * Be sure to have called devel/setup.bash 
 * Run catkin build
 
-### Version 2
-
-Be sure to build nautonomous_state_msgs and nautonomous_msgs first
+In the build, there are some dependencies that are important. Many of the designed modules use custom messages. Therefore, when building the workspace, first, the messages should be build. Also within the messages module, there are some dependencies. Building the code from scratch requires the following sequence of builds:
 * catkin build nautonomous_state_msgs
 * catkin build nautonomous_msgs
+* catkin build
 
-Install the utm python library
+To use the utm converter, a python library needs to be installed. When pip is not installed, install this first. Then, if pip is installed, use pip to install the utm library.
 * sudo easy_install pip
 * sudo pip install utm
 
