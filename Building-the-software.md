@@ -12,3 +12,5 @@ To use the utm converter, a python library needs to be installed. When pip is no
 * sudo easy_install pip
 * sudo pip install utm
 
+### Following builds ###
+When the messages module is build already and is not changed, it is possible to directly call catkin build to build your own code. To build a specific module and safe a lot of time, run catkin build name_of_module. 
