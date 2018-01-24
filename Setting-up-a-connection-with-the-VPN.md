@@ -14,7 +14,7 @@ Download the free "OpenVPN Connect" app from the respective app store.
 
 
 ## Connecting to the VPN Server using .ovpn files
-**note** this only works while using the Huawei dongle for the network. We have to figure out why this is the case
+**note - this only works while using the Huawei dongle for the network. The IP address of the dongle has to be the same as specified on the Raspberry Pi.**
 
 A .ovpn file is a configuration file that can be seen as an account, but these configuration files can be configured to be usable by more than one user at the same time. To get the .ovpn files used in this project, execute the command:  `git clone git@github.com:waternet/openvpn_client_files.git` from a terminal. It is also possible to ask someone to mail you the appropriate .ovpn file.
 
