@@ -14,6 +14,8 @@ Download the free "OpenVPN Connect" app from the respective app store.
 
 
 ## Connecting to the VPN Server using .ovpn files
+**note** this only works while using the Huawei dongle for the network. We have to figure out why this is the case
+
 A .ovpn file is a configuration file that can be seen as an account, but these configuration files can be configured to be usable by more than one user at the same time. To get the .ovpn files used in this project, execute the command:  `git clone git@github.com:waternet/openvpn_client_files.git` from a terminal. It is also possible to ask someone to mail you the appropriate .ovpn file.
 
 There are a couple of files in the cloned folder. If you are trying to connect from a linux pc, you will need to use `LinuxClient.ovpn`, for windows use `PCClient.ovpn`, for a mobile phone use `MobileClient.ovpn`. These three .ovpn files are configured to be usable by more than one user at the same time.
